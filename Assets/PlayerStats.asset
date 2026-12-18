@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85f3ff969924f3f4f9bc88a6db810814, type: 3}
+  m_Name: PlayerStats
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
+  trenchMoveSpeed: 5
+  fieldMoveSpeed: 4.5
+  accelTime: 0.08
+  fireInterval: 0.8
+  projectileSpeed: 18
+  projectileDamage: 1
+  projectileRange: 20
+  dodgeDistance: 3
+  dodgeDuration: 0.2
+  dodgeIFrameDuration: 0.15
+  dodgeCooldown: 0.8
+  maxHealth: 5
+  hitIFrameDuration: 0.6
+  parryWindow: 0.15
+  parryArcDegrees: 90
+  parryRadius: 1.2
+  parryCooldown: 0.5
+  parryProjectileSpeedMultiplier: 1.5
+  parryProjectileDamageMultiplier: 2
+  parryStaggerDuration: 1

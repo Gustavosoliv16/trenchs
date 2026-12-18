@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70992ca32419ac54a87ecc765708e291, type: 3}
+  m_Name: EnemyStats_Rifleman
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyStats
+  enemyType: 0
+  enemyName: Rifleman
+  maxHealth: 2
+  moveSpeed: 2.5
+  minFiringDistance: 6
+  maxFiringDistance: 9
+  telegraphDuration: 0.4
+  attackCooldown: 1.5
+  projectileDamage: 1
+  projectileSpeed: 12
+  projectileHeight: 0.6
+  meleeRange: 1.5
+  raiderTelegraphDuration: 0.5
+  meleeDamage: 1
+  chargeTelegraphDuration: 0.8
+  chargeDamage: 2
+  spreadProjectileCount: 5
+  spreadAngle: 45
+  phaseTransitionHealthPercent: 0.5
